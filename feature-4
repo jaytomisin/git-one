@@ -1,0 +1,3 @@
+<!DOCTYPE>
+<head> javascript </head>
+<script> document.getElementById("demo"),innerHTML= "Hello tomi"; </script>
